@@ -35,6 +35,10 @@
       "uk": "Правило морського бою №1: ніколи не ставте лінкор у куток... хіба що суперник точно чекає його в центрі."
     },
     {
+      "en": "In Craterfall, 45 degrees and full power is either a heroic hit or a very embarrassing self-crater.",
+      "uk": "У Craterfall кут 45° на повну силу — це або легендарне влучання, або епічний кратер під собою."
+    },
+    {
       "en": "Click me again for another piece of dubious tabletop wisdom.",
       "uk": "Натисніть ще раз — і отримаєте ще одну сумнівну настільну мудрість."
     }
@@ -184,6 +188,19 @@
       "message": {
         "en": "Splash confirmed. That four-decker is taking on water.",
         "uk": "Є пробиття! Чотирипалубник уже пішов на дно."
+      }
+    },
+    {
+      "id": "craterfall-word",
+      "words": ["craterfall", "tank", "танк", "танчики", "boom", "бум"],
+      "effect": "card-tilt",
+      "title": {
+        "en": "Incoming Shell!",
+        "uk": "Приліт снаряда!"
+      },
+      "message": {
+        "en": "Oops — forgot to check the wind speed again, didn't you?",
+        "uk": "Ой — знову забув подивитися на напрямок вітру, правда?"
       }
     }
   ],

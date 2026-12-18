@@ -6,7 +6,7 @@
     "category": "cards",
     "status": "online",
     "comingSoon": false,
-    "url": "https://wtypmah.duckdns.org/durak",
+    "url": "https://wtypmah.duckdns.org/durak/",
     "artwork": "/src/assets/images/game_durak_art_1797526173046.jpg",
     "title": {
       "en": "Durak",
@@ -24,7 +24,7 @@
     "category": "board",
     "status": "online",
     "comingSoon": false,
-    "url": "https://wtypmah.duckdns.org/domino",
+    "url": "https://wtypmah.duckdns.org/domino/",
     "artwork": "/src/assets/images/game_domino_art_1797526173953.jpg",
     "title": {
       "en": "Domino",
@@ -105,6 +105,24 @@
     "description": {
       "en": "Classic 10x10 naval fleet duel. Hide your squadron, call coordinates, and sink every last vessel.",
       "uk": "Класична морська дуель на полі 10x10. Сховайте ескадру, прораховуйте координати та потопіть флот суперника."
+    }
+  },
+  {
+    "id": "craterfall",
+    "order": 4,
+    "featured": false,
+    "category": "arcade",
+    "status": "online",
+    "comingSoon": false,
+    "url": "https://wtypmah.duckdns.org/craterfall/",
+    "artwork": "/src/assets/images/game_craterfall_art_1797599666695.jpg",
+    "title": {
+      "en": "Craterfall",
+      "uk": "Craterfall (Танчики)"
+    },
+    "description": {
+      "en": "Turn-based tank artillery for 2+ commanders. Pick your shell, guess the wind, and turn your friends' terrain into Swiss cheese.",
+      "uk": "Покрокові танкові дуелі для 2+ гравців. Обирай снаряд, лови кут і перетворюй позиції друзів на суцільні кратери."
     }
   }
 ]
