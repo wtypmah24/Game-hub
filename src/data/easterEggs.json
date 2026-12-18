@@ -1,0 +1,218 @@
+{
+  "consoleGreeting": {
+    "title": {
+      "en": "Game Hub DevTools",
+      "uk": "Game Hub — Привіт у консолі!"
+    },
+    "message": {
+      "en": "Looking under the table? Try the Konami code (↑↑↓↓←→←→BA) or type 'durak' or 'fish' on the page.",
+      "uk": "Заглядаєте під ігровий стіл? Спробуйте код Конамі (↑↑↓↓←→←→BA) або просто наберіть на сторінці «дурак» чи «риба»."
+    }
+  },
+  "footerQuips": [
+    {
+      "en": "Remember: if you're losing at Durak, just claim you're going easy on them.",
+      "uk": "Пам'ятайте: якщо не щастить у дурака — завжди можна сказати, що ви просто піддаєтесь."
+    },
+    {
+      "en": "A true domino master spots a blocked board three moves ahead.",
+      "uk": "Справжній майстер доміно бачить «рибу» за три ходи наперед."
+    },
+    {
+      "en": "No cat has ever lost a tabletop match after jumping straight onto the board.",
+      "uk": "Жоден кіт ще не програв партії, просто сівши посеред столу."
+    },
+    {
+      "en": "Even the lowest trump card has big ambitions.",
+      "uk": "Навіть козирна шістка мріє побити туза."
+    },
+    {
+      "en": "In Poker, going all-in with 2-7 offsuit is legally considered a personality trait.",
+      "uk": "У покері олл-ін на різномасних 2-7 — це не стратегія, а риса характеру."
+    },
+    {
+      "en": "Sea Battle rule #1: never put all four-deckers in a corner... unless they expect you not to.",
+      "uk": "Правило морського бою №1: ніколи не ставте лінкор у куток... хіба що суперник точно чекає його в центрі."
+    },
+    {
+      "en": "Click me again for another piece of dubious tabletop wisdom.",
+      "uk": "Натисніть ще раз — і отримаєте ще одну сумнівну настільну мудрість."
+    }
+  ],
+  "brandMultiClick": {
+    "clicksRequired": 5,
+    "messages": [
+      {
+        "en": "Secret level unlocked? Not quite — just +100 luck for your next match.",
+        "uk": "Секретний рівень? Майже — просто +100 до вдачі на наступну партію."
+      },
+      {
+        "en": "Easy on the logo, dealer! Your cards are already shuffled.",
+        "uk": "Обережніше з логотипом, круп'є вже перетасував колоду."
+      },
+      {
+        "en": "Achievement unlocked: Most curious clicker at the table.",
+        "uk": "Досягнення відкрито: найдопитливіший гравець за столом."
+      }
+    ]
+  },
+  "heroDoubleClick": [
+    {
+      "en": "House rule #1: Whoever knocks over the drink shuffles the next three rounds.",
+      "uk": "Правило дому №1: хто перекинув склянку, той тасує наступні три роздачі."
+    },
+    {
+      "en": "Fun fact: Those dominoes are purely decorative — nobody checked if it's a valid chain.",
+      "uk": "Цікавий факт: доміно на фото лежить для краси, чи є там «риба» — наука мовчить."
+    },
+    {
+      "en": "Checking the table for marked cards? Clean felt, honest game.",
+      "uk": "Перевіряєте, чи карти не краплені? Усе чесно, сукно чисте."
+    }
+  ],
+  "comingSoonClicks": {
+    "byGameId": {
+      "chess": [
+        {
+          "en": "The Queen is still polishing her crown. Check back soon.",
+          "uk": "Ферзь ще полірує корону. Зазирніть трохи згодом."
+        },
+        {
+          "en": "Knights are currently taking L-shaped coffee breaks.",
+          "uk": "Коні зараз на кавовій перерві буквою «Г»."
+        }
+      ],
+      "backgammon": [
+        {
+          "en": "The dice rolled under the sofa. Retrieving them shortly.",
+          "uk": "Кубики закотилися під диван. Уже дістаємо."
+        },
+        {
+          "en": "Still arguing over whether double sixes count twice right now.",
+          "uk": "Ще сперечаємося, чи рахувати дубль шість чотири рази."
+        }
+      ],
+      "poker": [
+        {
+          "en": "Hold your poker face — the dealer is still counting out the chips.",
+          "uk": "Тримайте покер-фейс — круп'є ще перераховує фішки."
+        },
+        {
+          "en": "Shuffling the deck... no, you can't peek at the river card yet.",
+          "uk": "Тасуємо колоду... ні, підглядати карту рівера заздалегідь не можна."
+        }
+      ],
+      "sea-battle": [
+        {
+          "en": "Wait a second — someone secretly stacked two ships touching diagonally.",
+          "uk": "Хвилинку — хтось хитро поставив кораблі впритул по діагоналі, перевіряємо флот."
+        },
+        {
+          "en": "Radar calibrated. Waiting for the admiral to pick coordinates.",
+          "uk": "Радар відкалібровано. Чекаємо, поки адмірал обере координати."
+        }
+      ]
+    },
+    "fallback": [
+      {
+        "en": "Still setting up the table for this one. Almost ready!",
+        "uk": "Ще розкладаємо фішки на цьому столі. Скоро буде!"
+      }
+    ]
+  },
+  "secretWords": [
+    {
+      "id": "durak-word",
+      "words": ["durak", "дурак"],
+      "effect": "card-tilt",
+      "title": {
+        "en": "Trump Suit Revealed",
+        "uk": "Козир відкрито"
+      },
+      "message": {
+        "en": "Careful — calling out 'Durak' out loud makes everyone check your hand.",
+        "uk": "Тихіше, слово «дурак» за столом одразу привертає увагу суперників!"
+      }
+    },
+    {
+      "id": "domino-fish",
+      "words": ["fish", "риба", "domino", "доміно"],
+      "effect": "gold-flash",
+      "title": {
+        "en": "RYBA! (Blocked Board)",
+        "uk": "РИБА!"
+      },
+      "message": {
+        "en": "Nobody can play a tile. Time to count the pips and blame the shuffler.",
+        "uk": "Нікому ходити! Час рахувати очки на руках і шукати винного."
+      }
+    },
+    {
+      "id": "gg-word",
+      "words": ["gg", "гг"],
+      "effect": "none",
+      "title": {
+        "en": "Good Game",
+        "uk": "Гарна гра!"
+      },
+      "message": {
+        "en": "Sportsmanship level: Grandmaster. Rematch?",
+        "uk": "Рівень поваги до суперника: Гросмейстер. Реванш?"
+      }
+    },
+    {
+      "id": "poker-word",
+      "words": ["poker", "покер", "allin", "олл-ін", "all-in"],
+      "effect": "gold-flash",
+      "title": {
+        "en": "All-In!",
+        "uk": "Олл-ін!"
+      },
+      "message": {
+        "en": "Bold move. Hopefully that wasn't just a pair of twos.",
+        "uk": "Сміливий хід! Сподіваємось, там не просто пара двійок."
+      }
+    },
+    {
+      "id": "seabattle-word",
+      "words": ["battleship", "hit", "потопив", "вбив", "поранив"],
+      "effect": "card-tilt",
+      "title": {
+        "en": "Direct Hit at B4!",
+        "uk": "Влучання по Б4!"
+      },
+      "message": {
+        "en": "Splash confirmed. That four-decker is taking on water.",
+        "uk": "Є пробиття! Чотирипалубник уже пішов на дно."
+      }
+    }
+  ],
+  "konamiCode": {
+    "title": {
+      "en": "Cheat Code Accepted",
+      "uk": "Чіт-код активовано"
+    },
+    "message": {
+      "en": "Your lucky draw for today:",
+      "uk": "Твій щасливий розклад на сьогодні:"
+    },
+    "fortunes": [
+      {
+        "en": "Ace of Hearts — bold openings pay off tonight.",
+        "uk": "Козирний туз — сміливі ходи сьогодні спрацюють."
+      },
+      {
+        "en": "Double Six (6:6) — drop the heavy piece early.",
+        "uk": "Дубль 6:6 — скидайте важкі кісточки першими."
+      },
+      {
+        "en": "Six of Spades — tiny card, huge comeback potential.",
+        "uk": "Шістка пік — маленька карта, але вирішує фінал партії."
+      },
+      {
+        "en": "Blank-Blank (0:0) — stealth mode activated.",
+        "uk": "Пусто-пусто (0:0) — режим тихого стратега активовано."
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "durak",
+    "order": 1,
+    "featured": true,
+    "category": "cards",
+    "status": "online",
+    "comingSoon": false,
+    "url": "https://wtypmah.duckdns.org/durak/",
+    "artwork": "/src/assets/images/game_durak_art_1797526173046.jpg",
+    "title": {
+      "en": "Durak",
+      "uk": "Дурак"
+    },
+    "description": {
+      "en": "Classic Eastern European shedding card game. Defend attacks, manage your trump suit, and empty your hand first. Don't be the fool — play!",
+      "uk": "Класична карткова гра. Відбивайте атаки суперників, бережіть козирні карти та позбудьтеся руки першим. Не будь дураком — пограй!"
+    }
+  },
+  {
+    "id": "domino",
+    "order": 2,
+    "featured": true,
+    "category": "board",
+    "status": "online",
+    "comingSoon": false,
+    "url": "https://wtypmah.duckdns.org/domino/",
+    "artwork": "/src/assets/images/game_domino_art_1797526173953.jpg",
+    "title": {
+      "en": "Domino",
+      "uk": "Доміно"
+    },
+    "description": {
+      "en": "Tactical tile-matching board game. Connect matching pips, block opponents, and control the board. And your life!",
+      "uk": "Тактична настільна гра з кісточками. З'єднуйте відповідні значення, блокуйте ходи суперників і контролюйте стіл. Та своє життя!"
+    }
+  },
+  {
+    "id": "chess",
+    "order": 3,
+    "featured": false,
+    "category": "strategy",
+    "status": "coming_soon",
+    "comingSoon": true,
+    "url": "",
+    "artwork": "/src/assets/images/game_chess_art_1797526174454.jpg",
+    "title": {
+      "en": "Chess",
+      "uk": "Шахи"
+    },
+    "description": {
+      "en": "Timeless 64-square strategy duel with clean board controls, timed matches, and local or online opponents. Make your Queen's move!",
+      "uk": "Безсмертна стратегічна дуель на 64 клітинках із чистим інтерфейсом, контролем часу та грою з друзями. Зроби свій хід королеви!"
+    }
+  },
+  {
+    "id": "backgammon",
+    "order": 4,
+    "featured": false,
+    "category": "board",
+    "status": "coming_soon",
+    "comingSoon": true,
+    "url": "",
+    "artwork": "/src/assets/images/game_backgammon_art_1797526175362.jpg",
+    "title": {
+      "en": "Backgammon",
+      "uk": "Нарди"
+    },
+    "description": {
+      "en": "Fast-paced dice and checker race across 24 points, balancing calculated risk with board positioning and grandpa vibes.",
+      "uk": "Динамічна настільна гра з кубиками та фішками, де точний розрахунок поєднується з тактичним контролем поля та вайбами діда."
+    }
+  },
+  {
+    "id": "poker",
+    "order": 5,
+    "featured": false,
+    "category": "cards",
+    "status": "coming_soon",
+    "comingSoon": true,
+    "url": "",
+    "artwork": "/src/assets/images/game_poker_art_1797534515043.jpg",
+    "title": {
+      "en": "Poker",
+      "uk": "Покер"
+    },
+    "description": {
+      "en": "Texas Hold'em tables built for clean bluffing, sharp reads, and nonstop tilt.",
+      "uk": "Столи для Техаського Холдему, створені для чистого блефу, точного розрахунку та постійного тільту."
+    }
+  },
+  {
+    "id": "sea-battle",
+    "order": 6,
+    "featured": false,
+    "category": "strategy",
+    "status": "coming_soon",
+    "comingSoon": true,
+    "url": "",
+    "artwork": "/src/assets/images/game_seabattle_art_1797534514218.jpg",
+    "title": {
+      "en": "Sea Battle",
+      "uk": "Морський бій"
+    },
+    "description": {
+      "en": "Classic 10x10 naval fleet duel. Hide your squadron, call coordinates, and sink every last vessel.",
+      "uk": "Класична морська дуель на полі 10x10. Сховайте ескадру, прораховуйте координати та потопіть флот суперника."
+    }
+  }
+]
