@@ -6,7 +6,7 @@
     "category": "cards",
     "status": "online",
     "comingSoon": false,
-    "url": "https://wtypmah.duckdns.org/durak/",
+    "url": "https://durak.example.com",
     "artwork": "/src/assets/images/game_durak_art_1797526173046.jpg",
     "title": {
       "en": "Durak",
@@ -24,7 +24,7 @@
     "category": "board",
     "status": "online",
     "comingSoon": false,
-    "url": "https://wtypmah.duckdns.org/domino/",
+    "url": "https://domino.example.com",
     "artwork": "/src/assets/images/game_domino_art_1797526173953.jpg",
     "title": {
       "en": "Domino",
@@ -91,12 +91,12 @@
   },
   {
     "id": "sea-battle",
-    "order": 6,
+    "order": 3,
     "featured": false,
     "category": "strategy",
-    "status": "coming_soon",
-    "comingSoon": true,
-    "url": "",
+    "status": "online",
+    "comingSoon": false,
+    "url": "https://wtypmah.duckdns.org/battleship/",
     "artwork": "/src/assets/images/game_seabattle_art_1797534514218.jpg",
     "title": {
       "en": "Sea Battle",
