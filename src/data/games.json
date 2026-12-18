@@ -6,7 +6,7 @@
     "category": "cards",
     "status": "online",
     "comingSoon": false,
-    "url": "https://durak.example.com",
+    "url": "https://wtypmah.duckdns.org/durak",
     "artwork": "/src/assets/images/game_durak_art_1797526173046.jpg",
     "title": {
       "en": "Durak",
@@ -24,7 +24,7 @@
     "category": "board",
     "status": "online",
     "comingSoon": false,
-    "url": "https://domino.example.com",
+    "url": "https://wtypmah.duckdns.org/domino",
     "artwork": "/src/assets/images/game_domino_art_1797526173953.jpg",
     "title": {
       "en": "Domino",
